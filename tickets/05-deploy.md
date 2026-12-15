@@ -1,6 +1,6 @@
 # 05: Deploy early and prepare the submission
 
-**Status:** planned
+**Status:** live; GitHub auto-deploy authorization outstanding
 **Blocked by:** 01: Create and list decks only.
 **Branch:** `ticket-5`
 **Spec:** [StudySprint PRD](../docs/PRD.md)
@@ -39,4 +39,7 @@ Vercel project. Secret values go into ignored local files or provider settings, 
 
 ## Evidence
 
-To be recorded after real deployment and verification. Do not treat a local build as a live deployment.
+Production is READY at https://studysprint-murex.vercel.app.
+Both live browser projects passed in separate runs; 38 tests and local build checks pass.
+Both SQL migrations and server environment variables are configured.
+The GitHub app authorization is the only outstanding account step for automatic push deployments.

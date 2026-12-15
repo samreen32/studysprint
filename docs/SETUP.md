@@ -10,13 +10,15 @@
    Connect the Vercel integration or sign in to its dashboard for import.
 4. One genuine disagreement with a scope recommendation and the reason, for reflection answer 1.
 
-Connect the Supabase and Vercel integrations if available. Connection alone does not necessarily
+The Supabase and Vercel integrations are connected for this build. Connection alone does not necessarily
 expose every deploy or key-management capability; use the provider dashboard for any unsupported step.
 
 ## Supabase schema
 
 Open the intended project's **SQL Editor**, create a query, paste the complete contents of
-`supabase/migrations/20261215064203_initial_schema.sql`, and run it once in the empty project.
+each SQL file in `supabase/migrations/` in filename order, and run each once in the empty project.
+The second migration adds review revisions; the app requires both. Both are already applied to
+the connected StudySprint project.
 Do not run it against an unrelated project with existing tables of the same names.
 
 Verify the result with this read-only query:

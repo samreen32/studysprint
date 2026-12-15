@@ -12,8 +12,8 @@ this document does not claim that a Claude slash command ran when it did not.
 - `setup-matt-pocock-skills`: local markdown tracker and a single domain glossary.
 - `to-spec`: PRD with user stories, data model, exact study rules, acceptance criteria, and exclusions.
 - `to-tickets`: five individually verifiable tickets with dependencies.
-- `tdd` (planned): behavioral tests at agreed boundaries, one red/green slice at a time.
-- Anthropic's `frontend-design` (planned): off-white interface, one accent, readable card, mobile support.
+- `tdd`: behavioral tests at agreed boundaries, one red/green slice at a time.
+- Anthropic's `frontend-design`: off-white interface, one accent, readable card, mobile support.
 
 Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
 [Anthropic frontend-design](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design).
@@ -26,8 +26,11 @@ Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
 - `mattpocock-skills@claude-plugins-official` 1.3.1 installed and enabled in project scope.
 - `frontend-design@claude-plugins-official` 1.1.1 installed and enabled in project scope.
 - `.claude/settings.json` records both project plugin selections.
-- Test boundaries and ticket plan proposed to the user; confirmation pending.
-- Scope/default questions sent to the user; genuine disagreement pending.
+- Test boundaries and ticket plan presented; the user instructed completion with the proposed defaults.
+- Scope questions presented; the user asked to stop pausing and complete the assignment.
+- Actual red/green cycles observed for deck/card validation, Leitner movement/order, and review concurrency.
+- Standards and Spec reviews completed by independent reviewers; findings fixed and re-reviewed.
+- See docs/review.md and docs/reflection.md for evidence and the limits of the recorded interview.
 
 The assignment's per-step prompts are source instructions. The user's current request authorizes
 completion of the assignment; no unperformed interaction or personal reflection is fabricated.

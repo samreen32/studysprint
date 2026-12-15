@@ -1,46 +1,88 @@
 # StudySprint
 
-A small flashcard app with decks, plain-text cards, and five Leitner boxes.
-Built for the Build and Ship StudySprint assignment.
+A calm flashcard app with decks, plain-text cards, and five Leitner boxes.
 
-## Current progress
+**Live app:** https://studysprint-murex.vercel.app  
+**Repository:** https://github.com/samreen32/studysprint
 
-The assignment has been reviewed. Project rules, the PRD, five tickets, skill configuration,
-the initial SQL migration, and the setup guide are prepared.
-Application implementation and verification have not started while the proposed test boundaries
-and package plan await confirmation. Hosted deployment also needs the user's service setup.
+## What works
 
-## Start here
+- Create and list decks with persisted card counts.
+- Add cards with server validation: required front/back, each up to 200 characters.
+- Reveal answers, choose Got it or Missed it, and finish a finite session.
+- Correct advances one box, capped at 5; incorrect resets to 1.
+- Lower boxes appear first, with deterministic ordering inside each box.
+- Save progress before advancing; reject stale review revisions.
+- Use the app on desktop or a 375px phone screen.
 
-- [PRD](docs/PRD.md): user stories, exact behavior, data model, acceptance criteria, scope.
-- [Tickets](tickets/README.md): five vertical slices and their dependencies.
-- [Account setup](docs/SETUP.md): GitHub, Supabase, Vercel, and environment instructions.
-- [Requirement checklist](docs/requirements.md): every grading and submission requirement.
-- [Decision log](docs/decisions.md): fixed requirements, proposed defaults, pending user input.
-- [Skills record](docs/skills.md): real installation and recipe evidence.
-- [Project rules](CLAUDE.md): implementation and security conventions.
-- [SQL migration](supabase/migrations/20261215064203_initial_schema.sql): initial tables and RLS.
+The assignment MVP uses one shared public collection with no login. It has no AI, paid APIs,
+editing/deleting, imports, charts, streaks, reminders, or calendar-based review scheduling.
 
-## User inputs still needed
+## Assignment submission
 
-1. Empty public GitHub repository URL (`studysprint`, with no generated files).
-2. Intended Supabase project URL/dashboard link and a connected integration or dashboard session.
-3. Vercel account connection or dashboard access for importing the GitHub repository.
-4. Confirmation of the proposed ticket, test-boundary, and dependency plan.
-5. A genuine disagreement with one scope recommendation and a short reason.
+See [the submission checklist](docs/SUBMISSION.md) for all seven required items.
 
-Put real Supabase values only in the ignored local `.env.local` and Vercel environment settings.
-Never send passwords, personal access tokens, or the server secret key in chat.
+- [PRD](docs/PRD.md)
+- [Five tickets](tickets/README.md)
+- [Five reflection answers](docs/reflection.md)
+- [Passing-test screenshot](evidence/npm-test.jpg)
+- [Git-history screenshot](evidence/git-log.jpg)
+- [Review and verification record](docs/review.md)
+- [Deployment record](docs/deployment.md)
 
-## Product scope
+## Run locally
 
-Create/list decks, add cards, reveal answers, and self-assess recall.
-Correct moves up one box (maximum 5); incorrect resets to box 1.
-Review lower boxes first, each initial card once per session.
-No login, AI, editing/deleting, charts, imports, scheduled reminders, or paid APIs.
+Use Node 24.15 or later within the Node 24 release line and npm.
 
-## Submission status
+```sh
+npm ci
+```
 
-This is a preparation checkpoint, not a completed app or live deployment.
-Passing-test screenshots, a six-commit final history screenshot, public URLs, and final reflection
-will be added after implementation and real verification.
+Put SUPABASE_URL and SUPABASE_SECRET_KEY into an ignored .env.local file. Apply both SQL migrations
+in supabase/migrations/ in filename order for a fresh database. Both are already applied to the
+connected project. Read [the setup guide](docs/SETUP.md) for exact instructions.
+
+```sh
+npm run dev
+```
+
+Open http://localhost:3000. Never put the server secret into a client component, a NEXT_PUBLIC_
+variable, Git, chat, or a screenshot.
+
+## Verify
+
+```sh
+npm test
+npm run lint
+npm run build
+npm run typecheck
+```
+
+38 Vitest tests cover the mandatory six cases plus server operations, boundaries, and concurrency.
+The production build includes TypeScript checks. Stop the dev server before a production build;
+restart it before further local browser checks.
+
+With a running app, the two browser projects verify the complete workflow at desktop and 375px:
+
+```sh
+BASE_URL=http://localhost:3000 npm run test:e2e
+```
+
+These tests use installed Google Chrome and create disposable decks prefixed E2E. Screenshots are
+written to evidence/. Unit and build checks run on GitHub Actions without production credentials.
+
+## Deployment
+
+Next.js App Router, TypeScript, Tailwind, Supabase Postgres, Vitest, and Vercel. All database calls
+use server-only modules; both tables have RLS and no public policies. Review revisions are checked
+and incremented atomically.
+
+The app is deployed directly through the connected Vercel account. Vercel's GitHub app still needs
+account authorization before automatic redeployment on Git pushes can be enabled. Connect the
+existing samreen32/studysprint repository in the existing Vercel project's Git settings.
+
+## Process evidence
+
+The assignment skills are installed in project scope. Their recipes were used with Codex; no
+unperformed Claude slash-command session is claimed. See [skills](docs/skills.md),
+[decisions](docs/decisions.md), and [project rules](CLAUDE.md).

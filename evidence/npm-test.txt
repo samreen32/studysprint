@@ -1,0 +1,13 @@
+
+> studysprint@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /Users/samreenkarim/Documents/Codex/2026-12-15/i/outputs/studysprint
+
+
+ Test Files  6 passed (6)
+      Tests  38 passed (38)
+   Start at  15:01:22
+   Duration  231ms (transform 33%, import 29%, tests 26%, worker 12%)
+
