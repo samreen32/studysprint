@@ -20,8 +20,7 @@ export async function createDeck(repo: DeckRepository, input: unknown) {
 
 export async function getDecks(repo: DeckRepository) {
   return (await repo.listDecks()).sort((a, b) =>
-    a.name.localeCompare(b.name, "en", { sensitivity: "base" }) ||
-    a.created_at.localeCompare(b.created_at) || a.id.localeCompare(b.id));
+    b.created_at.localeCompare(a.created_at) || a.id.localeCompare(b.id));
 }
 
 export async function getDeckDetails(repo: CardRepository, deckId: string) {

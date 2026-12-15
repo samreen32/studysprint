@@ -35,7 +35,9 @@ of a larger study platform. This assignment uses one shared public collection, w
 - A blank or whitespace-only name returns `Deck name is required` and creates no record.
 - A name longer than 80 characters returns `Deck name must be 80 characters or fewer`.
 - Duplicate names are allowed; deck identity is its UUID.
-- Default order is alphabetical, case-insensitive, then creation time and ID; the default is retained.
+- Decks are ordered by creation time descending, then ID ascending for equal timestamps.
+- Follow-up decision on 15 December 2026: newest-first replaces the proposed alphabetical order
+  so recently added study topics are easier to find. The user delegated this choice to the assistant.
 - The empty state explains how to create a first deck.
 
 ### Cards

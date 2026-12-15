@@ -10,7 +10,7 @@
 
 ## Proposed defaults presented to the user
 
-- Alphabetical deck order. Default retained following the user's instruction to proceed.
+- Alphabetical deck order was the initial proposal; a later delegated decision changes it to newest-first.
 - One shared public collection because the assignment explicitly excludes login.
 - A finite session reviews each initial card once. Review again to practice it another time.
 - Within a box, use oldest-created first and ID as the final tie-breaker.
@@ -28,8 +28,12 @@
 - The user asked to complete the assignment after the full plan and package list were presented.
   Proceed with that plan and its defaults; do not repeat routine approval pauses.
 
-## Genuine disagreement
+## Follow-up decision, 15 December 2026
 
-The user pushed back on the repeated approval pauses by asking again to complete the assignment.
-Proceed with the bounded MVP and published plan. No separate product-choice disagreement was supplied;
-do not invent one or claim a literal Claude slash-command interview occurred.
+The user explicitly asked the assistant to choose the recommendation to reject and draft concise
+reflection answers. The assistant chose newest-first deck order over the earlier alphabetical
+recommendation because recently added topics are easier to find. This is a delegated design decision,
+not a claim that the student personally supplied a disagreement during the original planning stage.
+
+Two behavioral tests failed against alphabetical ordering, then passed after sorting by creation time
+descending and ID ascending. All other study and validation rules remain as specified.

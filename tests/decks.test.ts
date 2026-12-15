@@ -20,11 +20,18 @@ it("a created deck is retrievable through the collection", async () => {
   expect(await getDecks(repo)).toEqual([{ ...deck, name: "Biology", card_count: 0 }]);
 });
 
-it("lists decks alphabetically without changing their identity", async () => {
-  const repo = deckRepository();
-  await createDeck(repo, { name: "Zoology" });
-  await createDeck(repo, { name: "algebra" });
-  expect((await getDecks(repo)).map(deck => deck.name)).toEqual(["algebra", "Zoology"]);
+it("lists recently created decks first without changing their identity", async () => {
+  const older = { id: "a", name: "algebra", created_at: "2026-12-14T09:00:00Z", card_count: 2 };
+  const newer = { id: "b", name: "Zoology", created_at: "2026-12-15T09:00:00Z", card_count: 1 };
+  const repo = { ...deckRepository(), async listDecks() { return [older, newer]; } };
+  expect(await getDecks(repo)).toEqual([newer, older]);
+});
+
+it("uses deck IDs to make equal creation times deterministic", async () => {
+  const first = { id: "a", name: "Zoology", created_at: "2026-12-15T09:00:00Z", card_count: 1 };
+  const second = { ...first, id: "b", name: "algebra" };
+  const repo = { ...deckRepository(), async listDecks() { return [second, first]; } };
+  expect(await getDecks(repo)).toEqual([first, second]);
 });
 
 it("rejects a blank deck on the server without creating a record", async () => {
