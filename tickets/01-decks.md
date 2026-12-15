@@ -1,6 +1,6 @@
 # 01: Create and list decks
 
-**Status:** planned
+**Status:** complete
 **Blocked by:** None (can start immediately).
 **Branch:** `ticket-1`
 **Spec:** [StudySprint PRD](../docs/PRD.md)
@@ -12,15 +12,15 @@ and reload to find it still saved in Supabase.
 
 ## Acceptance criteria
 
-- [ ] Next.js App Router, TypeScript, Tailwind, npm, and Vitest are configured.
-- [ ] Server-only Supabase access and the versioned SQL migration are available.
-- [ ] Both tables have RLS enabled with no public access policies.
-- [ ] A valid name creates one deck and refreshes the collection.
-- [ ] Blank and over-80-character names show field errors without saving.
-- [ ] Persisted decks show their card counts in the agreed order.
-- [ ] Empty collection, database failure, and missing-configuration states are clear.
-- [ ] Validation/operation tests, lint, and production build pass.
-- [ ] The slice is committed on its ticket branch and merged to `main`.
+- [x] Next.js App Router, TypeScript, Tailwind, npm, and Vitest are configured.
+- [x] Server-only Supabase access and the versioned SQL migration are available.
+- [x] Both tables have RLS enabled with no public access policies.
+- [x] A valid name creates one deck and refreshes the collection.
+- [x] Blank and over-80-character names show field errors without saving.
+- [x] Persisted decks show their card counts in the agreed order.
+- [x] Empty collection, database failure, and missing-configuration states are clear.
+- [x] Validation/operation tests, lint, and production build pass.
+- [x] The slice is committed on its ticket branch and merged to `main`.
 
 ## Plan
 
@@ -32,4 +32,7 @@ and reload to find it still saved in Supabase.
 
 ## Evidence
 
-To be recorded after implementation and verification.
+Seven validation/application tests pass. Typecheck, lint, and production build pass.
+Browser check: empty-name error, create Biology fundamentals, reload and confirm persistence.
+Supabase migration applied; both tables have RLS and zero public policies.
+Hosted deployment is tracked by ticket 5.

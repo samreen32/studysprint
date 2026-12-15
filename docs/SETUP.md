@@ -16,7 +16,7 @@ expose every deploy or key-management capability; use the provider dashboard for
 ## Supabase schema
 
 Open the intended project's **SQL Editor**, create a query, paste the complete contents of
-`supabase/migrations/202612150001_initial_schema.sql`, and run it once in the empty project.
+`supabase/migrations/20261215064203_initial_schema.sql`, and run it once in the empty project.
 Do not run it against an unrelated project with existing tables of the same names.
 
 Verify the result with this read-only query:

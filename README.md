@@ -19,7 +19,7 @@ and package plan await confirmation. Hosted deployment also needs the user's ser
 - [Decision log](docs/decisions.md): fixed requirements, proposed defaults, pending user input.
 - [Skills record](docs/skills.md): real installation and recipe evidence.
 - [Project rules](CLAUDE.md): implementation and security conventions.
-- [SQL migration](supabase/migrations/202612150001_initial_schema.sql): initial tables and RLS.
+- [SQL migration](supabase/migrations/20261215064203_initial_schema.sql): initial tables and RLS.
 
 ## User inputs still needed
 

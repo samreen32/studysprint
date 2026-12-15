@@ -1,6 +1,6 @@
 # StudySprint product requirements
 
-**Status:** specification prepared; user confirmation of test boundaries and one scope preference pending.
+**Status:** implementation authorized following the published plan and defaults.
 **Platform:** responsive web app. **Stack:** Next.js App Router, TypeScript, Tailwind,
 Supabase Postgres, Vitest, npm, Vercel. **Cost:** no paid API dependencies.
 
@@ -35,7 +35,7 @@ of a larger study platform. This assignment uses one shared public collection, w
 - A blank or whitespace-only name returns `Deck name is required` and creates no record.
 - A name longer than 80 characters returns `Deck name must be 80 characters or fewer`.
 - Duplicate names are allowed; deck identity is its UUID.
-- Default order is alphabetical, case-insensitive, then creation time and ID; this preference is pending.
+- Default order is alphabetical, case-insensitive, then creation time and ID; the default is retained.
 - The empty state explains how to create a first deck.
 
 ### Cards
