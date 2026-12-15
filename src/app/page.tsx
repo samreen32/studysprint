@@ -1,3 +1,5 @@
+import { hasDatabaseConfig } from "@/lib/config";
+import { SetupNotice } from "@/components/setup-notice";
 import { CreateDeck } from "@/components/create-deck";
 import { PaperScene } from "@/components/paper-scene";
 import { Icon } from "@/components/icons";
@@ -8,6 +10,7 @@ import Link from "next/link";
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
+  if (!hasDatabaseConfig(process.env)) return <SetupNotice />;
   const decks = await getDecks(repository);
   return <>
     <section className="hero">

@@ -7,7 +7,7 @@ Each ticket is one demonstrable slice, implemented on its own branch.
 | --- | --- | --- | --- | --- |
 | 1 | [Create and list decks](01-decks.md) | None | `ticket-1` | complete |
 | 2 | [Add flashcards](02-cards.md) | 1 | `ticket-2` | complete |
-| 3 | [Study with Leitner boxes](03-study.md) | 2 | `ticket-3` | planned |
+| 3 | [Study with Leitner boxes](03-study.md) | 2 | `ticket-3` | complete |
 | 4 | [Polish the complete experience](04-polish.md) | 3 | `ticket-4` | planned |
 | 5 | [Deploy and prepare submission](05-deploy.md) | 1 only | `ticket-5` | planned |
 

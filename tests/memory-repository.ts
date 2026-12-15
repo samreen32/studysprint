@@ -16,15 +16,16 @@ export function memoryRepository(): Repository {
     async getDeck(id) { return decks.find(deck => deck.id === id) ?? null; },
     async listCards(deckId) { return cards.filter(card => card.deck_id === deckId).map(card => ({ ...card })); },
     async createCard(deckId, input) {
-      const card = { ...input, id: crypto.randomUUID(), deck_id: deckId, box: 1, created_at: timestamp() };
+      const card = { ...input, id: crypto.randomUUID(), deck_id: deckId, box: 1, revision: 0, created_at: timestamp() };
       cards.push(card);
       return { ...card };
     },
     async getCard(deckId, cardId) { return cards.find(card => card.id === cardId && card.deck_id === deckId) ?? null; },
-    async updateBox(deckId, cardId, expectedBox, box) {
-      const card = cards.find(card => card.id === cardId && card.deck_id === deckId && card.box === expectedBox);
+    async updateBox(deckId, cardId, expectedRevision, box) {
+      const card = cards.find(card => card.id === cardId && card.deck_id === deckId && card.revision === expectedRevision);
       if (!card) return null;
       card.box = box;
+      card.revision += 1;
       return { ...card };
     },
   };

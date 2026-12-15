@@ -14,6 +14,7 @@ Deploy to Vercel. Package manager: npm. No AI or paid APIs.
 
 ## Rules
 
+- Stop the local dev server before a production build; restart it before further browser checks.
 - Work on one ticket branch at a time. State the plan before coding.
 - The user's current authorization governs approvals. Ask about material scope changes.
 - Write a failing test before each logic change; keep the tests meaningful.

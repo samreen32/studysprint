@@ -11,7 +11,7 @@ function deckRepository() {
       return deck;
     },
     async listDecks() { return [...decks]; },
-  } as Repository;
+  } satisfies Pick<Repository, "createDeck" | "listDecks">;
 }
 
 it("a created deck is retrievable through the collection", async () => {

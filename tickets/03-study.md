@@ -1,6 +1,6 @@
 # 03: Study a deck with Leitner boxes
 
-**Status:** planned
+**Status:** complete
 **Blocked by:** 02: Add flashcards.
 **Branch:** `ticket-3`
 **Spec:** [StudySprint PRD](../docs/PRD.md)
@@ -12,17 +12,17 @@ Box changes persist in Supabase before the session advances.
 
 ## Acceptance criteria
 
-- [ ] Box 2 + `Got it` becomes box 3; box 5 stays in box 5.
-- [ ] Box 4 + `Missed it` becomes box 1.
-- [ ] Cards in boxes 3, 1, 2 are presented in the order 1, 2, 3.
-- [ ] Ties use creation time then ID; the original card collection is not mutated.
-- [ ] Each initial card appears once; completed cards are not immediately reinserted.
-- [ ] The answer is hidden initially; ratings are available after reveal.
-- [ ] A save failure keeps the same card visible and allows retry.
-- [ ] Stale box changes are rejected rather than overwriting a newer review.
-- [ ] Empty sessions offer an add-card action; finished sessions offer return/restart.
-- [ ] The four mandatory Leitner tests and the full check suite pass.
-- [ ] The branch is committed and merged.
+- [x] Box 2 + `Got it` becomes box 3; box 5 stays in box 5.
+- [x] Box 4 + `Missed it` becomes box 1.
+- [x] Cards in boxes 3, 1, 2 are presented in the order 1, 2, 3.
+- [x] Ties use creation time then ID; the original card collection is not mutated.
+- [x] Each initial card appears once; completed cards are not immediately reinserted.
+- [x] The answer is hidden initially; ratings are available after reveal.
+- [x] A save failure keeps the same card visible and allows retry.
+- [x] Stale box changes are rejected rather than overwriting a newer review.
+- [x] Empty sessions offer an add-card action; finished sessions offer return/restart.
+- [x] The four mandatory Leitner tests and the full check suite pass.
+- [x] The branch is committed and merged.
 
 ## Plan
 
@@ -33,4 +33,8 @@ Box changes persist in Supabase before the session advances.
 
 ## Evidence
 
-To be recorded after implementation and verification.
+The required Leitner examples passed through observed red/green cycles.
+A browser session completed one correct and one missed card; the next session put the missed card first.
+The review found a 1→2→1 stale-snapshot edge case; an atomic revision column and regression test fix it.
+A real Supabase HTTP check confirms stale revision rejection. Unit suite: 38 tests passing.
+Typecheck and lint pass; final production build is repeated after the polish ticket.

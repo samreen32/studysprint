@@ -86,6 +86,7 @@ of a larger study platform. This assignment uses one shared public collection, w
 | cards | front | text, required, trimmed length 1–200 |
 | cards | back | text, required, trimmed length 1–200 |
 | cards | box | integer, required, default 1, range 1–5 |
+| cards | revision | integer, required, default 0, incremented per review for optimistic concurrency |
 | cards | created_at | timestamptz, required, defaults to now |
 
 Index cards by deck, box, creation time, and ID. Enable RLS on both tables with no public policies.
