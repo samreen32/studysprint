@@ -1,6 +1,6 @@
 # 04: Polish the complete study experience
 
-**Status:** planned
+**Status:** complete
 **Blocked by:** 03: Study with Leitner boxes.
 **Branch:** `ticket-4`
 **Spec:** [StudySprint PRD](../docs/PRD.md)
@@ -12,15 +12,15 @@ This ticket improves the existing flow without adding product scope.
 
 ## Acceptance criteria
 
-- [ ] Warm off-white background, one strong accent, consistent spacing and typography.
-- [ ] A large centered question/answer card visibly flips on reveal.
-- [ ] Clear `Got it` and `Missed it` controls with keyboard focus and pending states.
-- [ ] All form fields have labels and errors are announced accessibly.
-- [ ] The app fits a 375px viewport without horizontal overflow.
-- [ ] Reduced-motion preferences are respected.
-- [ ] Empty, loading, completion, not-found, and service-error states are intentional.
-- [ ] Browser verification and the full automated checks pass.
-- [ ] The branch is committed and merged.
+- [x] Warm off-white background, one strong accent, consistent spacing and typography.
+- [x] A large centered question/answer card visibly flips on reveal.
+- [x] Clear `Got it` and `Missed it` controls with keyboard focus and pending states.
+- [x] All form fields have labels and errors are announced accessibly.
+- [x] The app fits a 375px viewport without horizontal overflow.
+- [x] Reduced-motion preferences are respected.
+- [x] Empty, loading, completion, not-found, and service-error states are intentional.
+- [x] Browser verification and the full automated checks pass.
+- [x] The branch is committed and merged.
 
 ## Plan and components
 
@@ -32,4 +32,7 @@ This ticket improves the existing flow without adding product scope.
 
 ## Evidence
 
-To be recorded after implementation and verification.
+Frontend-design direction implemented across collection, deck form, flashcards, and completion states.
+Full browser workflow passes at desktop and exactly 375px with no overflow.
+See evidence/study-desktop.png, evidence/study-mobile.png and docs/review.md.
+38 unit/application tests, typecheck, lint and optimized build pass.
