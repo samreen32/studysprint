@@ -1,1 +1,36 @@
-/* Deck and study layouts are completed with their feature tickets. */
+.back-link { display:inline-flex; align-items:center; gap:8px; color:var(--muted); font-size:13px; margin-top:34px; min-height:44px; }
+.back-link:hover { color:var(--forest); }
+.deck-heading { display:flex; justify-content:space-between; align-items:center; gap:25px; padding-block:18px 40px; }
+.deck-heading h1 { font-size:43px; letter-spacing:-1.5px; font-weight:550; overflow-wrap:anywhere; }
+.deck-heading p { margin-top:12px; color:var(--muted); font-size:14px; }
+.deck-workspace { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:42px; align-items:start; }
+.card-list { display:grid; gap:15px; }
+.saved-card { background:white; padding:24px; border:1px solid var(--line); border-radius:10px; overflow-wrap:anywhere; }
+.saved-card-top { display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:11px; margin-bottom:17px; }
+.saved-card h3 { font-size:18px; font-weight:600; line-height:1.5; white-space:pre-wrap; }
+.saved-card>p { color:var(--muted); margin-top:12px; padding-top:12px; border-top:1px solid #eef0e9; font-size:14px; white-space:pre-wrap; }
+.box-badge { color:var(--forest); background:var(--sage); font-size:11px; font-weight:600; border-radius:5px; padding:4px 9px; }
+.empty-cards { min-height:310px; border:1px dashed #bdc7b5; border-radius:10px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:35px; color:var(--muted); }
+.empty-cards h2 { margin-block:17px 10px; font-size:22px; color:var(--ink); }
+.empty-cards p { max-width:320px; font-size:14px; }
+.add-card-panel { padding:28px; background:#eef1e8; border:1px solid var(--line); border-radius:12px; scroll-margin-top:20px; }
+.add-card-panel .deck-symbol { margin-bottom:16px; background:#e1e8db; padding:8px; }
+.add-card-panel h2 { font-size:22px; font-weight:600; letter-spacing:-.5px; }
+.add-card-panel>p { color:var(--muted); font-size:12px; margin-top:9px; }
+.add-card-panel form { margin-top:25px; }
+.add-card-panel label { display:flex; justify-content:space-between; }
+.add-card-panel label>span { font-weight:400; font-size:11px; color:var(--muted); }
+.add-card-panel .form-note { font-size:11px; text-align:center; margin-top:17px; }
+.full-width { width:100%; }
+.success-message { color:var(--forest); font-size:12px; margin-bottom:12px; }
+@media(max-width:800px) {
+  .deck-workspace { gap:25px; }
+  .add-card-panel { padding:23px; }
+}
+@media(max-width:640px) {
+  .back-link { margin-top:20px; }
+  .deck-heading { align-items:flex-start; flex-direction:column; padding-bottom:30px; }
+  .deck-heading h1 { font-size:35px; }
+  .deck-workspace { grid-template-columns:1fr; gap:30px; }
+  .empty-cards { min-height:240px; padding:25px; }
+}

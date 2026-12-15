@@ -3,6 +3,7 @@ import { PaperScene } from "@/components/paper-scene";
 import { Icon } from "@/components/icons";
 import { getDecks } from "@/lib/studysprint";
 import { repository } from "@/server/repository";
+import Link from "next/link";
 
 export const dynamic = "force-dynamic";
 
@@ -19,11 +20,11 @@ export default async function Home() {
     <section aria-labelledby="collection-title">
       <div className="section-heading"><h2 id="collection-title">Your decks <span className="count-label">{decks.length} {decks.length === 1 ? "deck" : "decks"}</span></h2><span>A space for everything you’re learning</span></div>
       {decks.length ? <div className="deck-grid">
-        {decks.map(deck => <article className="deck-tile" key={deck.id}>
+        {decks.map(deck => <Link className="deck-tile" key={deck.id} href={`/decks/${deck.id}`}>
           <span className="deck-symbol"><Icon name="cards" size={24} /></span>
           <h3>{deck.name}</h3><p>{deck.card_count} {deck.card_count === 1 ? "card" : "cards"}</p>
-          <div className="tile-bottom"><span>Your next learning adventure</span><Icon name="cards" size={17} /></div>
-        </article>)}<CreateDeck tile />
+          <div className="tile-bottom"><span>{deck.card_count ? "Open deck" : "Add your first card"}</span><Icon name="arrow" size={17} /></div>
+        </Link>)}<CreateDeck tile />
       </div> : <div className="empty-collection">
         <div><h3>Big ideas start with a small deck.</h3><p>Your collection is ready for its first topic. Create a deck above, then fill it with questions worth remembering.</p></div>
         <div className="how-list">{[
