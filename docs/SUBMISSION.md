@@ -1,6 +1,6 @@
 # StudySprint assignment submission
 
-[Download the submission PDF](StudySprint_Final_Submission.pdf). The name field is fillable.
+[Download the submission PDF](StudySprint_Final_Submission.pdf).
 
 | Required item | Link |
 | --- | --- |
