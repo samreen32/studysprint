@@ -34,4 +34,4 @@
 ## Extra evidence
 
 [Desktop study](../evidence/study-desktop.png), [375px study](../evidence/study-mobile.png),
-[collection](../evidence/collection-desktop.png), [review](review.md), [deployment](deployment.md).
+[live collection](../evidence/collection-live.jpg), [review](review.md), [deployment](deployment.md).

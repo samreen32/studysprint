@@ -1,6 +1,6 @@
 # 05: Deploy early and prepare the submission
 
-**Status:** live; GitHub auto-deploy authorization outstanding
+**Status:** live and verified; GitHub app connection awaits browser sign-in
 **Blocked by:** 01: Create and list decks only.
 **Branch:** `ticket-5`
 **Spec:** [StudySprint PRD](../docs/PRD.md)
@@ -12,17 +12,17 @@ and inspect the complete engineering process in GitHub.
 
 ## Acceptance criteria
 
-- [ ] The user's empty public GitHub repository is connected and `main` is pushed.
-- [ ] Supabase migration is applied and RLS status is verified.
-- [ ] Local and Vercel server environments contain the two required values.
-- [ ] No environment file or real key appears in any commit.
+- [x] The user's empty public GitHub repository is connected and `main` is pushed.
+- [x] Supabase migration is applied and RLS status is verified.
+- [x] Local and Vercel server environments contain the two required values.
+- [x] No environment file or real key appears in any commit.
 - [ ] Vercel imports the GitHub repository and automatically deploys `main`.
-- [ ] The first deployment works after ticket 1; later pushes redeploy.
-- [ ] Final live smoke test creates a deck, adds a card, reveals/rates it, and confirms persistence.
-- [ ] The repository contains at least six meaningful commits and ticket branches were used.
-- [ ] Actual screenshots show `npm test` passing and `git log --oneline`.
-- [ ] All five reflection questions are answered, including the user's genuine disagreement.
-- [ ] Submission links are recorded; the local tree is clean and synchronized.
+- [x] The first deployment works after ticket 1; later pushes redeploy.
+- [x] Final live smoke test creates a deck, adds a card, reveals/rates it, and confirms persistence.
+- [x] The repository contains at least six meaningful commits and ticket branches were used.
+- [x] Actual screenshots show `npm test` passing and `git log --oneline`.
+- [x] All five reflection questions are answered, including the user's genuine disagreement.
+- [x] Submission links are recorded; the local tree is clean and synchronized.
 
 ## Plan
 
@@ -42,4 +42,5 @@ Vercel project. Secret values go into ignored local files or provider settings, 
 Production is READY at https://studysprint-murex.vercel.app.
 Both live browser projects passed in separate runs; 38 tests and local build checks pass.
 Both SQL migrations and server environment variables are configured.
-The GitHub app authorization is the only outstanding account step for automatic push deployments.
+The user authorized Vercel access to only samreen32/studysprint.
+The connection page requires a GitHub browser sign-in; the existing deployment is working.

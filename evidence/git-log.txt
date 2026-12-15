@@ -1,0 +1,9 @@
+15fadfd docs: prepare StudySprint submission and verified deployment record
+012f17b test: verify polished study flow on desktop and 375px mobile
+27101d5 feat: study Leitner cards with finite sessions and atomic review revisions
+65265ef feat: add flashcards with server validation and persistent deck details
+b1fdbc4 feat: create and list decks with server validation and Supabase
+2035ddd chore: install assignment skills and prepare Supabase setup
+3bb6b9f docs: tickets
+95e28b2 docs: PRD for StudySprint
+b8fc91a chore: project setup, skills config and CLAUDE.md
