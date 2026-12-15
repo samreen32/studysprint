@@ -22,11 +22,12 @@ editing/deleting, imports, charts, streaks, reminders, or calendar-based review 
 
 See [the submission checklist](docs/SUBMISSION.md) for all seven required items.
 
+- [Final submission PDF](docs/StudySprint_Final_Submission.pdf)
 - [PRD](docs/PRD.md)
 - [Five tickets](tickets/README.md)
 - [Five reflection answers](docs/reflection.md)
-- [Passing-test screenshot](evidence/npm-test.jpg)
-- [Git-history screenshot](evidence/git-log.jpg)
+- [Passing-test screenshot](evidence/terminal-npm-test.jpg)
+- [Git-history screenshot](evidence/terminal-git-log.jpg)
 - [Review and verification record](docs/review.md)
 - [Deployment record](docs/deployment.md)
 
@@ -58,7 +59,7 @@ npm run build
 npm run typecheck
 ```
 
-38 Vitest tests cover the mandatory six cases plus server operations, boundaries, and concurrency.
+39 Vitest tests cover the mandatory six cases plus server operations, boundaries, and concurrency.
 The production build includes TypeScript checks. Stop the dev server before a production build;
 restart it before further local browser checks.
 

@@ -5,8 +5,9 @@
 - Supabase project: `studysprint`, Mumbai (`ap-south-1`), Free plan quoted $0/month.
 - Vercel project: `studysprint`, Node 24.x, functions in Mumbai (`bom1`).
 - Initial production deployment: `dpl_zmvpwtpVcmvRpgq4Vx9SB7DWx7T1` at the first deck slice.
-- Complete app deployment: `dpl_2LiCeWyhFMP4w8jbpZj4VZXd9Y2w`, source commit `012f17b`.
-- Both production deployments reached READY. The public domain remains the same across releases.
+- Earlier complete app deployment: `dpl_2LiCeWyhFMP4w8jbpZj4VZXd9Y2w`, source commit `012f17b`.
+- Follow-up production deployment: `dpl_Eh5QRo6v13neAgEym6mZ7r5NG2oz`, source commit `a82a059`, with newest-first deck order.
+- All three production deployments reached READY. The public domain remains the same across releases.
 - Supabase migrations `initial_schema` and `card_review_revision` are applied and verified.
 - `SUPABASE_URL` and `SUPABASE_SECRET_KEY` are set for Production and Preview; the latter is a Secret.
 

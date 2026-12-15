@@ -1,8 +1,10 @@
 {
-  "commitsAudited": 8,
-  "blobsAudited": 105,
-  "trackedEnvironmentFiles": [],
-  "secretMatchesInHistory": 0,
-  "secretMatchesInWorkingFiles": 0,
-  "secretMatchesInClientBundles": 0
+  "captured_at_utc": "2026-12-15T11:46:31.919013+00:00",
+  "commits_at_audit": 11,
+  "historical_blobs_scanned": 129,
+  "tracked_environment_files": 0,
+  "actual_server_secret_matches_history": 0,
+  "actual_server_secret_matches_working_tree": 0,
+  "actual_server_secret_matches_client_bundles": 0,
+  "note": "Only counts recorded; no credential values or fingerprints included."
 }

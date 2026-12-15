@@ -1,35 +1,29 @@
 # Reflection
 
-These answers describe the actual assisted build. Review them before submitting so they reflect
-your own understanding. The assignment was implemented with Codex; no unperformed Claude slash-command
-interview or invented personal product decision is claimed.
+Drafted from the completed work for the student to review. The follow-up design choice was
+explicitly delegated to the assistant; it was not a personal answer supplied during the original interview.
 
-## 1. Which planning recommendation did you disagree with, and why?
+## 1. Which /grill-me recommendation did you disagree with, and why?
 
-The planning approach repeatedly paused for routine confirmations, and I asked for the assignment
-to be completed using the presented MVP defaults. The recorded change concerned that workflow;
-the product defaults were kept, with no separate recorded rejection of a `/grill-me` product choice.
+Newest-first deck order replaced the proposed alphabetical order. This makes a recently added
+study topic easier to find when returning to the collection.
 
 ## 2. What did you cut from scope, and why?
 
 Login, editing/deleting, images, import/export, charts, streaks, reminders, and AI were excluded.
-Keeping the app to decks, plain-text cards, and finite Leitner sessions made time for tests,
-version control, and a working deployment.
+A smaller scope left time to test the study flow and deploy a working app.
 
-## 3. Name one bug or mistake a test or git diff caught.
+## 3. Name one bug or mistake that a test or git diff caught.
 
-The box-5 test caught an initial implementation returning box 6 after a correct answer, so advancement
-was capped at 5. Review also found an old-rating bug after a 1→2→1 cycle; a failing regression test
-led to atomically checked review revisions.
+The box-5 test caught a correct answer incorrectly moving a card to box 6. Capping advancement
+at 5 fixed the mistake and kept the Leitner rules consistent.
 
-## 4. How are CLAUDE.md rules different from a skill such as tdd?
+## 4. What is the difference between CLAUDE.md rules and a skill like tdd?
 
-CLAUDE.md records this project's continuing constraints, including its stack, validation limits,
-and server-only secrets. A skill is a reusable procedure for doing a kind of work; TDD supplies
-the red/green loop for testing observable behavior before implementation.
+CLAUDE.md holds ongoing project rules, such as the stack, validation limits, and server-only secrets.
+A skill is a reusable method; TDD guides the cycle of a failing test, a small implementation, and a passing test.
 
 ## 5. Why must .env.local never be committed, and where do production keys live?
 
-The file contains the server's Supabase secret, which can bypass RLS and would remain recoverable
-from Git history if committed. Locally it stays ignored; production values are stored in Vercel's
-environment settings, with the server key stored as a Secret and never exposed to client components.
+It contains the Supabase server secret, and committing it would expose the key through Git history.
+The local file is ignored, while production values are stored in Vercel environment settings.

@@ -20,7 +20,7 @@ They reviewed the implementation from the ticket-document baseline, including th
 
 ## Verification
 
-- 38 Vitest tests cover validation, decks, cards, Leitner movement/order, reviews, and setup detection.
+- 39 Vitest tests cover validation, decks, cards, Leitner movement/order, reviews, and setup detection.
 - The six assignment examples all pass. The box-5 test caught an initial box-6 result during TDD.
 - TypeScript, ESLint, and the optimized Next.js build pass.
 - Browser checks cover empty-field errors, create, save, reveal, rate, finite completion, and reload persistence.
@@ -30,3 +30,9 @@ They reviewed the implementation from the ticket-document baseline, including th
 
 Run the browser suite against a running app with `BASE_URL=http://localhost:3000 npm run test:e2e`.
 It creates decks prefixed `E2E`; these are disposable verification data, not production seed content.
+
+## Follow-up order decision
+
+Two tests first failed against alphabetical deck ordering, then passed after implementing
+newest-first order with ID tie-breaking. The full suite now contains 39 passing tests.
+Lint, production build, and typecheck also passed after this change.

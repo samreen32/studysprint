@@ -34,3 +34,14 @@ Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
 
 The assignment's per-step prompts are source instructions. The user's current request authorizes
 completion of the assignment; no unperformed interaction or personal reflection is fabricated.
+
+## Follow-up completion, 15 December 2026
+
+The actual `/mattpocock-skills:grill-me` CLI attempt returned HTTP 401 because the saved
+Claude OAuth token had expired. Reauthentication is required for a literal Claude slash-command
+session. Plugin installation and the Codex recipe workflow are verified separately.
+
+The user then delegated the product choice and requested a concise PDF. The assistant chose
+newest-first over alphabetical deck order, observed two failing order tests, implemented the change,
+and reran the full suite: 39 tests passed. Real integrated-terminal screenshots replace the earlier
+terminal-style viewer images as the primary submission evidence.
