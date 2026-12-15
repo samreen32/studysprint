@@ -1,0 +1,31 @@
+# Skills and process evidence
+
+## Coding environment
+
+The assignment permits Claude Code or another coding tool. This implementation is being built
+with Codex. Claude Code is also available locally. Actual recipe use is recorded below;
+this document does not claim that a Claude slash command ran when it did not.
+
+## Recipes
+
+- Matt Pocock's `grill-me` / `grilling`: used to identify scope choices and request a real user disagreement.
+- `setup-matt-pocock-skills`: local markdown tracker and a single domain glossary.
+- `to-spec`: PRD with user stories, data model, exact study rules, acceptance criteria, and exclusions.
+- `to-tickets`: five individually verifiable tickets with dependencies.
+- `tdd`: behavioral tests at agreed boundaries, one red/green slice at a time.
+- Anthropic's `frontend-design`: calm off-white interface, one accent, readable study card, mobile support.
+
+Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
+[Anthropic frontend-design](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design).
+
+## Current record
+
+- Node, npm, Git, and Claude Code versions checked locally.
+- GitHub CLI authentication checked without revealing credentials.
+- Upstream Matt Pocock recipes read from a checkout of the public repository.
+- Claude project-scope plugin installation requested; final result will be recorded after completion.
+- Test boundaries and ticket plan proposed to the user; confirmation pending.
+- Scope/default questions sent to the user; genuine disagreement pending.
+
+The assignment's per-step prompts are source instructions. The user's current request authorizes
+completion of the assignment; no unperformed interaction or personal reflection is fabricated.
