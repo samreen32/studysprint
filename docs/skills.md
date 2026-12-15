@@ -12,8 +12,8 @@ this document does not claim that a Claude slash command ran when it did not.
 - `setup-matt-pocock-skills`: local markdown tracker and a single domain glossary.
 - `to-spec`: PRD with user stories, data model, exact study rules, acceptance criteria, and exclusions.
 - `to-tickets`: five individually verifiable tickets with dependencies.
-- `tdd`: behavioral tests at agreed boundaries, one red/green slice at a time.
-- Anthropic's `frontend-design`: calm off-white interface, one accent, readable study card, mobile support.
+- `tdd` (planned): behavioral tests at agreed boundaries, one red/green slice at a time.
+- Anthropic's `frontend-design` (planned): off-white interface, one accent, readable card, mobile support.
 
 Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
 [Anthropic frontend-design](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design).
@@ -23,7 +23,9 @@ Sources: [Matt Pocock skills](https://github.com/mattpocock/skills),
 - Node, npm, Git, and Claude Code versions checked locally.
 - GitHub CLI authentication checked without revealing credentials.
 - Upstream Matt Pocock recipes read from a checkout of the public repository.
-- Claude project-scope plugin installation requested; final result will be recorded after completion.
+- `mattpocock-skills@claude-plugins-official` 1.3.1 installed and enabled in project scope.
+- `frontend-design@claude-plugins-official` 1.1.1 installed and enabled in project scope.
+- `.claude/settings.json` records both project plugin selections.
 - Test boundaries and ticket plan proposed to the user; confirmation pending.
 - Scope/default questions sent to the user; genuine disagreement pending.
 
